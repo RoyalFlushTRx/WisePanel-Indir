@@ -3,6 +3,17 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 1 Aralık 2026 — ✨ Ürün açma Biletwise A–Z rehberine göre yenilendi
+- ✨ **Liste kutusu artık nasıl yazarsanız anlar:** büyük harf, ayraçsız ("FENERBAHÇE GALATASARAY"), yazım hatası ("Galatasray" → Galatasaray, uyarıyla), "14 aralık", "20.45" gibi yazımlar. Tarih / saat / salon eksikse önce panelin maç listesine, sonra Biletwise'taki ürünlere bakar. Anlaşılmayan satırda "🪄 Komut kutusuna yaz" düğmesi çıkar.
+- ✨ **Geçen sezondan aynı adlı ürün varsa** yeni ürün açmak yerine eski ürünü yeni tarihe alma önerilir (rehber 06.2.2).
+- Formdaki değerler rehbere göre: taban fiyat türe göre (opera / bale / müzikal 80 € / 67 £, TL'de taban yok), CL / EL / ECL'de continue kapalı, para birimi salonun ülkesine göre (Türkiye TRY, İngiltere GBP, diğerleri EURO), kargo ve komisyon aynı türdeki mevcut üründen, teslim tarihi kuralı.
+- Ad, kırıntı adı, meta ve açıklama kalıpları rehberle aynı; **kriket ve dart** türleri eklendi.
+- Salon ve kategori araması güçlendi; saat dilimi denetleniyor.
+- Seri açarken üst üste 3 hata olursa seri durur; her kayıt geri okunur.
+- Yeni ürüne türün kart görseli, Biletwise'taki mevcut bir üründen kopyalanarak eklenir (Ayarlar'dan kapatılabilir).
+- Biletwise'a yazma eskisi gibi yalnız sizin onayınızla: önce bir örnek ürün açılır, "Devam" deyince kalanlar açılır.
+- *Ana bilgisayar güncellemesi yapıldı;* paneli yenileyin (F5), telefonda uygulamayı kapatıp açın.
+
 ## 1 Aralık 2026 — ✨ Görüntülü görüşmede donma giderildi (aktarma sunucusu)
 - ✨ İnternetten (ör. İstanbul'dan) yapılan görüntülü görüşmelerde iki taraf birbirine doğrudan bağlanamadığında görüntü ve ses artık WhatsApp'taki gibi gerçek görüntülü arama olarak ana bilgisayardaki **aktarma sunucusundan (TURN)** akar: saniyede ~30 kare, hat zayıflayınca kalite kendiliğinden ayarlanır. Eskiden bu durumda görüntü saniyede ~1 kareyle gidiyordu.
 - Masaüstü, telefon ve Windows uygulaması kendiliğinden kullanır; bir şey yapmak gerekmez. Görüşmedeki bağlantı rozeti "Akıcı bağlantı (aktarma sunucusu)" gösterir.
