@@ -3,6 +3,11 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 1 Aralık 2026 — ✨ Görüntülü görüşmede donma giderildi (aktarma sunucusu)
+- ✨ İnternetten (ör. İstanbul'dan) yapılan görüntülü görüşmelerde iki taraf birbirine doğrudan bağlanamadığında görüntü ve ses artık WhatsApp'taki gibi gerçek görüntülü arama olarak ana bilgisayardaki **aktarma sunucusundan (TURN)** akar: saniyede ~30 kare, hat zayıflayınca kalite kendiliğinden ayarlanır. Eskiden bu durumda görüntü saniyede ~1 kareyle gidiyordu.
+- Masaüstü, telefon ve Windows uygulaması kendiliğinden kullanır; bir şey yapmak gerekmez. Görüşmedeki bağlantı rozeti "Akıcı bağlantı (aktarma sunucusu)" gösterir.
+- Yalnız giriş yapmış ve o anda görüşmede olan kullanıcılara kısa ömürlü şifreyle açılır. Ayarlar → Telsiz → "🔁 Aktarma sunucusu (TURN)" ile kapatılabilir.
+
 ## 27 Kasım 2026 — ✨ Ferencváros maçlarına otomatik Fradi kart mesajı, otomatik mesajlarda gecikme
 - ✨ Ev sahibi **Ferencváros** olan maçların yeni bilet satışlarında müşteriye Fradi Supporter Card mesajı alıcı sohbetinden otomatik gider (deplasman maçlarına gitmez). Yalnız bu güncellemeden sonra gelen satışlara; aynı alıcıya aynı maç için bir kez. Ayarlar → Müşteri mesajları'ndan kapatılabilir, metni değiştirilebilir.
 - ✨ Yunan maçı, Como 1907 ve Ferencváros otomatik mesajlarının her birine **Gönderim** seçimi: Hemen (varsayılan) ya da satış ilk görüldükten 5 dk – 24 saat sonra. Süre dolduğunda maç başlamış ya da satış iptal edilmişse gitmez.
