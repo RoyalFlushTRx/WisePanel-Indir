@@ -3,6 +3,11 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 7 Aralık 2026 — Gişe taraması "Aldık" notlu ve Crvena Sales satışlarını atlar
+- Seller notuna **yalnız "Aldık"** yazılmış satış (bilet alındı, müşteriye yüklenmeyi bekliyor) ve satıcısı **Crvena Sales** olan satış, gişe taramasında tedarik edilmiş sayılır.
+- Maçın **bütün** açık satışları böyleyse o maçın gişe kontrolü, gişe uyarıları ve açılış / haber halkaları durur; kuyrukta bekleyen otomatik kontrol de çıkarılır. Bir satışın bile notu yoksa ya da notta başka bir şey yazıyorsa ("Aldık, yarın yükleriz" gibi) kontrol eskisi gibi sürer.
+- *Ana bilgisayar güncellemesi yapıldı;* bir şey yapmanız gerekmez.
+
 ## 1 Aralık 2026 — ✨ Ürün açma Biletwise A–Z rehberine göre yenilendi
 - ✨ **Liste kutusu artık nasıl yazarsanız anlar:** büyük harf, ayraçsız ("FENERBAHÇE GALATASARAY"), yazım hatası ("Galatasray" → Galatasaray, uyarıyla), "14 aralık", "20.45" gibi yazımlar. Tarih / saat / salon eksikse önce panelin maç listesine, sonra Biletwise'taki ürünlere bakar. Anlaşılmayan satırda "🪄 Komut kutusuna yaz" düğmesi çıkar.
 - ✨ **Geçen sezondan aynı adlı ürün varsa** yeni ürün açmak yerine eski ürünü yeni tarihe alma önerilir (rehber 06.2.2).
