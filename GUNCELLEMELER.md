@@ -3,6 +3,14 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 7 Aralık 2026 — Ses susturucu ve gece sessizi
+- Üst çubuğa 🔊 / 🔇 düğmesi geldi (telefonda da var). Basınca o cihazda alarmlar dahil hiçbir ses çalmaz; yeniden basana kadar sürer. Yazılar, bildirimler ve kırmızı ekranlar aynen görünür, yalnız ses gelmez.
+- Alarm çalarken basarsanız ses hemen kesilir, Windows ses düzeyi eski haline döner; alarm ekranı açık kalır. Düğme alarm ekranının içinde de var.
+- Gece 00:00–09:00 arası (cihazın saatiyle) bütün sesler kendiliğinden susar, sabah 09:00'da kendiliğinden açılır. Gece gerekirse düğmeyle o gece için sesi açabilirsiniz.
+- Kabul ettiğiniz bir telsiz görüşmesinde karşı tarafın sesi kesilmez.
+- Masaüstü bildirim düğmesinin simgesi 💬 / 🚫 oldu (ses düğmesiyle karışmasın diye).
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez, panel kendiliğinden yenilenir.
+
 ## 7 Aralık 2026 — Panel daha az RAM kullanıyor
 - Panel penceresi her bip sesinde (yeni satış, mesaj, gişe uyarısı) bir ses bağlamı açıp hiç kapatmıyordu; her bip yaklaşık 1,7 MB olarak birikiyor, günlerce açık kalan bilgisayarda yüzlerce MB'a varıyordu. Artık ses bitince kapatılıyor. Ses, süre ve ses düzeyi aynı.
 - Satış listesi dakikada bir, hiçbir şey değişmemişken baştan çiziliyordu. Artık değişiklik yoksa yeniden çizilmiyor; görünüm, kaydırma ve sıralama aynı.
