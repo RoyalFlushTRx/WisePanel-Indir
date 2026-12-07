@@ -3,6 +3,12 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 7 Aralık 2026 — Panel daha az RAM kullanıyor
+- Panel penceresi her bip sesinde (yeni satış, mesaj, gişe uyarısı) bir ses bağlamı açıp hiç kapatmıyordu; her bip yaklaşık 1,7 MB olarak birikiyor, günlerce açık kalan bilgisayarda yüzlerce MB'a varıyordu. Artık ses bitince kapatılıyor. Ses, süre ve ses düzeyi aynı.
+- Satış listesi dakikada bir, hiçbir şey değişmemişken baştan çiziliyordu. Artık değişiklik yoksa yeniden çizilmiyor; görünüm, kaydırma ve sıralama aynı.
+- Yavaş bağlantıda yoklama üst üste binmiyor (aynı anda birden çok tam veri indirilmiyor). Yoklama sıklığı aynı; takılı bir istek yoklamayı durdurmaz.
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez, panel kendiliğinden yenilenir.
+
 ## 7 Aralık 2026 — Gişe taraması "Aldık" notlu ve Crvena Sales satışlarını atlar
 - Seller notuna **yalnız "Aldık"** yazılmış satış (bilet alındı, müşteriye yüklenmeyi bekliyor) ve satıcısı **Crvena Sales** olan satış, gişe taramasında tedarik edilmiş sayılır.
 - Maçın **bütün** açık satışları böyleyse o maçın gişe kontrolü, gişe uyarıları ve açılış / haber halkaları durur; kuyrukta bekleyen otomatik kontrol de çıkarılır. Bir satışın bile notu yoksa ya da notta başka bir şey yazıyorsa ("Aldık, yarın yükleriz" gibi) kontrol eskisi gibi sürer.
