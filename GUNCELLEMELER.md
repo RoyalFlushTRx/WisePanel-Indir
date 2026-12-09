@@ -3,6 +3,17 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 9 Aralık 2026 — Zamanlı bilet yükleme: güvenlik düzeltmeleri
+- Bağımsız bir kod incelemesi ve sahte Biletwise ile uçtan uca denemeler yapıldı; bulunan hatalar düzeltildi.
+- **İptal her zaman geçerli:** Aynı anda vakti gelen iki yüklemeden biri sürerken diğerini iptal ederseniz, iptal edilen artık hiçbir koşulda gönderilmez (önceden "yüklenemedi" diye görünebiliyor, nadiren dosya yine gidebiliyordu).
+- **Saati belli olmayan maç:** Biletwise'ta maçın saati yazmıyorsa "Maça … kala" seçeneği kapalı gelir ("maç saati bilinmiyor"). Önceden öğlen 12:00 varsayılıp biletler saatler önce gidebiliyordu. Böyle maçta "Belirli tarih ve saatte" kullanın.
+- **Dosyası olan satışa ek yükleme:** İlk deneme geçici bir hatayla (ör. giriş linki o an geçersiz) olmazsa yeniden deneme artık düzgün çalışıyor; yanlışlıkla "daha önce dosya yüklenmiş" diye durmuyor.
+- **Bilgisayar kapalı kaldıysa:** Ana bilgisayar ya da panel vakit geldiğinde kapalıydıysa ve maç başlamışsa (ya da vakitten 3 saat geçmişse) yükleme yapılmaz; "Vakti geçti, dosyalar gönderilmedi" bildirimi gelir.
+- Seçilen dosyaların yalnız bir kısmı kaydedildiyse bildirim "belirsiz" olarak, "Biletwise'ta kontrol edin" uyarısıyla gelir.
+- Zamanlı yüklemenin sonuç bildirimi, telefonda "Yeni satış" bildirimleri kapalı olsa da gelir (zamanlayan kişiye); 🔔 merkezinde Satışlar altında görünür.
+- Hareket geçmişinde "Bilet yüklemesini zamanladı" / "Zamanlı bilet yüklemesini iptal etti" yazar.
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez, panel kendiliğinden yenilenir.
+
 ## 9 Aralık 2026 — Zamanlı bilet yükleme
 - Bilet yükleme penceresine **"Ne zaman yüklensin"** seçeneği geldi (telefonda da var): **Hemen**, **Maça … kala** (10 dk – 1 gün) ya da **Belirli tarih ve saatte**.
 - Dosyaları seçip "Zamanla"ya basınca dosyalar ana bilgisayarda saklanır; vakti gelince WisePanel bu satışa kendiliğinden yükler. Panelin açık olması gerekmez, ana bilgisayar açık olmalı.
