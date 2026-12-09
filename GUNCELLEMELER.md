@@ -3,6 +3,14 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 9 Aralık 2026 — Zamanlı bilet yükleme
+- Bilet yükleme penceresine **"Ne zaman yüklensin"** seçeneği geldi (telefonda da var): **Hemen**, **Maça … kala** (10 dk – 1 gün) ya da **Belirli tarih ve saatte**.
+- Dosyaları seçip "Zamanla"ya basınca dosyalar ana bilgisayarda saklanır; vakti gelince WisePanel bu satışa kendiliğinden yükler. Panelin açık olması gerekmez, ana bilgisayar açık olmalı.
+- Yükleme, elle yüklemeyle aynı kontrollerden geçer: satış yükleme aşamasında değilse ya da bu arada başkası dosya yüklediyse yüklemez, size bildirir.
+- Biletwise oturumu kapalıysa veya aşama henüz uygun değilse 2 dakikada bir yeniden dener (en geç 3 saat, maç başlayana kadar). Sonucu belirsiz kalan bir yükleme ise müşteriye iki kez gitmesin diye asla tekrarlanmaz.
+- Satış ayrıntısında "⏱ … yüklenecek" satırı görünür, **İptal** ile vazgeçilebilir. Sonuç 🔔 bildirim ve telefon bildirimi olarak gelir.
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez.
+
 ## 7 Aralık 2026 — Ses susturucu ve gece sessizi
 - Üst çubuğa 🔊 / 🔇 düğmesi geldi (telefonda da var). Basınca o cihazda alarmlar dahil hiçbir ses çalmaz; yeniden basana kadar sürer. Yazılar, bildirimler ve kırmızı ekranlar aynen görünür, yalnız ses gelmez.
 - Alarm çalarken basarsanız ses hemen kesilir, Windows ses düzeyi eski haline döner; alarm ekranı açık kalır. Düğme alarm ekranının içinde de var.
