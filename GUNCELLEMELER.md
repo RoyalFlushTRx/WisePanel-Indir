@@ -3,6 +3,12 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 14 Aralık 2026 — Gişe taraması tarayıcıyla, daha detaylı
+- Gişe görevi artık JavaScript ile çizilen resmi satış sayfalarını (fiyat, "satın al" düğmesi, "sold out" yazısı sonradan yüklenen sayfalar) panelin görünmez tarayıcısıyla açıp okuyor. Önceden bu sayfalar boş göründüğü için birçok maç "bilinmiyor" ya da "satışta olabilir" kalıyordu.
+- Satın alma düğmesi maça özel bir sayfaya gidiyorsa o sayfa da açılıp kategori ve fiyat orada kontrol ediliyor.
+- Tur başına 10 yerine 6 maç inceleniyor; her maça daha çok zaman ayrılıyor (resmi sayfa, düğmenin gittiği sayfa, kulüp duyuruları, yerel bilet haberleri).
+- Bot doğrulaması, Cloudflare ya da bekleme odası gösteren siteler (ör. Passo, Bubilet, Ticketmaster) aşılmaz; bu maçlarda eskisi gibi duyuru ve haberlerden bakılır.
+
 ## 9 Aralık 2026 — Zamanlı bilet yükleme: güvenlik düzeltmeleri
 - Bağımsız bir kod incelemesi ve sahte Biletwise ile uçtan uca denemeler yapıldı; bulunan hatalar düzeltildi.
 - **İptal her zaman geçerli:** Aynı anda vakti gelen iki yüklemeden biri sürerken diğerini iptal ederseniz, iptal edilen artık hiçbir koşulda gönderilmez (önceden "yüklenemedi" diye görünebiliyor, nadiren dosya yine gidebiliyordu).
