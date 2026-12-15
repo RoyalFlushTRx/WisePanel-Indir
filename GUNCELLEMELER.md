@@ -3,6 +3,29 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 16 Aralık 2026 — Satıştan zam / indirim, sepet hatırlatma (otomatik WhatsApp), Ürün aç düzeltmesi, Windows uygulaması 2.2.2
+- **💶 Satıştan zam / indirim:** Satışa tıklayınca açılan çekmecede (telefonda satış ayrıntısında) yeni **"Fiyat — Biletwise ilanlarımız"** bölümü var. **▲ Zam yap** ya da **▼ İndirim yap** → yüzde (5 · 10 · 15 · 20 · 25 ya da elle) → **Tüm kategoriler** ya da **Seçilen kategoriler** → **Uygula**. Değişiklik Biletwise'a hemen yazılır ve geri okunarak doğrulanır. Panele giren herkes kullanabilir.
+  - Yalnız **bizim satıcı hesabımızın satılmamış ilanları** değişir. Başka satıcıların ilanlarına ve satılmış ilanlarımıza dokunulmaz.
+  - Fiyatlar tam sayıya yuvarlanır. Taban 30 € / 25 £ (opera / bale 80 € / 67 £). Zam en çok %100, indirim en çok %50.
+  - Pencere önce hangi Biletwise ürününün eşlendiğini ("✓ satılan ilan bu üründe") ve her kategoride önce → sonra fiyatı gösterir. Son 30 dakikada aynı maça zam / indirim yapıldıysa sarı uyarı çıkar (iki kez zam olmasın).
+  - Yanlışlık olursa aynı ekrandan **Geri al** (son iş, 24 saat içinde).
+  - Yönetici özelliği Ayarlar → **"💶 Satıştan zam / indirim"** bölümünden kapatabilir (açık başlar). İlk kullanımda az ilanlı bir maçta küçük bir yüzdeyle deneyip Biletwise'ta kontrol edin.
+- **🛒 Sepet hatırlatma (otomatik WhatsApp):** Biletwise "Cart reminders" listesine yeni telefon numarası gelince WP Toplu Mesaj ile otomatik WhatsApp mesajı gider: **+90 numaralara Türkçe, diğerlerine İngilizce**. Her numaraya bir kez. **Kapalı başlar.**
+  - Kart WhatsApp görünümündeki **Toplu Mesaj** sekmesinde; Windows uygulamasında üst çubuktaki **🛒 Sepet hatırlatma** düğmesiyle açılır.
+  - İlk kurulum: yönetici karttaki **"Yapıyı oku"** düğmesine basar (panel sayfayı yalnız okur, hiçbir şey göndermez ya da silmez). Okuyamazsa nedeni kartta yazar.
+  - Gönderecek bilgisayar **Windows uygulaması 2.2.2** olmalı. Toplu Mesaj sekmesinde WhatsApp Web'e giriş yapılıp **"Bu bilgisayardan gönder"** denir.
+  - Şalter açıldığı anda listede olanlara gönderilmez. Mesaj listeye girişten 20 dakika sonra, 09:00–21:00 arasında gider. Mesajlar arasında 90–180 sn beklenir; saatte en çok 10, günde en çok 30 mesaj. Metinleri ve sınırları yönetici karttan değiştirir.
+  - O bilgisayarda WhatsApp'ı kullanırken ya da elle toplu gönderim sürerken otomatik gönderim bekler. WhatsApp hesap uyarısı gösterirse şalter kendiliğinden kapanır ve yöneticiye bildirim gider. Başka bir nedenle durursa kartta **"Devam ettir"** çıkar.
+  - Sorumluluk: WhatsApp kurallarına uyma ile İYS / ticari ileti onayı ve KVKK yükümlülükleri kullanıcıdadır; şikâyet ve engellemeler WhatsApp hesabını kısıtlatabilir.
+- **🛒 Ürün aç (Claude komutu) düzeltmesi:** Komutla ürün açılmıyordu; asıl nedeni fiyatlardaki kategori adlarının salonun kategori adlarıyla eşleşmemesiydi.
+  - Fiyatı salonun kategori adıyla yazın (ör. "Maraton 4500 TL"). "Kategori 1, Kategori 2 …" yalnız salondaki kategori sayısı kadar verilirse sırayla eşlenir; kartta hangi kategoriye gittiği yazar ve iş ekranında ayrıca onay (gerekçe) istenir.
+  - Eşlenemeyen fiyat artık kartı engellemez; kartta ⚠️ ile görünür ve iş ekranında **Satırı düzelt → Kategori fiyatları** ile düzeltilir.
+  - Onayla'dan sonra bildirimde kaç öğenin hazır olduğu ve sıradaki adım yazar; **"İlk ürünü örnek aç →"** düğmesi iş ekranına götürür. Güvenlik akışı aynı: önce bir örnek ürün açılır, kontrol edilir, kalanı "Devam" ile açılır.
+  - Kategori Biletwise'ta pasifse Onayla kapalı olur; kategoriyi Biletwise'ta etkinleştirip komutu yeniden yazın. Aynı sanatçının birden çok tarihi için **"Hepsini tek işte onayla"** düğmesi var.
+  - Başarısız komutlar komut kutusundaki **"Son başarısız komutlar"** listesinde ve Hareketler'de hata koduyla görünür.
+- **Windows uygulaması 2.2.2:** Sepet hatırlatmayı gönderen bilgisayar desteği. Diğer bilgisayarların güncellemesi de önerilir.
+- *Ana bilgisayar güncellemesi yapıldı.* Windows uygulaması kendini 2.2.2'ye günceller (ya da [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir).
+
 ## 15 Aralık 2026 — WhatsApp şirket hatları (Hat 1 / Hat 2), Toplu Mesaj, Windows uygulaması 2.2.1
 - **💬 WhatsApp görünümünde yeni sekmeler:** **Hat 1** ve **Hat 2** (şirket WhatsApp numaraları), **Vekâlet** ve **Toplu Mesaj**. Telefonda da aynı sekmeler var.
 - **Hat 1 / Hat 2:** Şirket numarası panele bağlı cihaz olarak bağlanır; tüm sohbetler ve gruplar panelde görünür. Panele giren herkes okur ve yanıtlar. Yazı, fotoğraf, video, belge ve sesli mesaj (mikrofonla kaydedip) gönderilir. Mesaja uzun basınca, sağ tıklayınca ya da ⌄ düğmesiyle Yanıtla, Tepki, Kopyala, Düzenle (yalnız gönderimden sonraki ilk 15 dakika) ve Herkesten sil çıkar. Herkesten silme gönderimden sonraki **60 saat** içinde yapılabilir.
