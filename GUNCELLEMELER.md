@@ -3,6 +3,12 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 15 Aralık 2026 — WhatsApp vekâlet: görüntüleme yalnız Operasyon SENDE iken
+- Vekâlet sohbetini artık **yalnız kurulumda (⚙) seçilen kullanıcılar** görür. Yöneticiler de seçilmedikçe görmez; kurulumdaki listede yöneticiler de var (en çok 10 kişi). Seçilmemiş yönetici, sohbet yerine "kurulumdan kendinizi seçin" yazısını ve Operasyon şalterini görür.
+- **Operasyon NORMAL** iken vekilin sohbet görüntülemesi kapalıdır: mesajlar, fotoğraflar ve yazma kutusu görünmez; ekranda "Operasyon NORMAL: sohbet görüntülemesi kapalı" yazar. **Operasyon SENDE** olunca sohbet kendiliğinden açılır (tüm sohbet görünür); NORMAL'e dönünce yeniden kapanır.
+- Seçili yönetici sohbeti her zaman görür (şalteri kendisi değiştirir). Bildirimler yalnız vekile gider.
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez.
+
 ## 15 Aralık 2026 — WhatsApp vekâlet: fotoğraf, sesli mesaj, tikler, kişinin durumu, arama
 - **Fotoğraf ve sesli mesaj:** Kişinin gönderdiği fotoğraf ve çıkartma sohbette görünür, dokununca büyür. Sesli mesaj panelde dinlenir (iPhone'da iOS 18.4 ve sonrası gerekir). Video, belge ve tek seferlik fotoğraflar "telefonda açın" diye yazar. Bu güncellemeden önce gelmiş fotoğraflar "[Fotoğraf]" olarak kalır.
 - **Fotoğraf gönderme:** Yazma kutusunun yanındaki ataçla (ya da yapıştırarak / sürükleyip bırakarak) fotoğraf gönderilir; kutuya yazılan metin fotoğrafın açıklaması olur.
