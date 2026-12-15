@@ -3,6 +3,12 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 15 Aralık 2026 — WhatsApp eşleme düzeltmesi
+- "Eşleme kodu al" düğmesi "bad-request" hatası veriyordu: panel WhatsApp'a kendini tanımadığı bir cihaz adıyla tanıtıyordu. Düzeltildi; kullanılan WhatsApp kütüphanesi de güvenlik düzeltmesi içeren yeni sürüme (7.2.2) yükseltildi.
+- Eşleme sırasında telefondaki bildirimde "Chrome (Mac OS)" yazabilir, bu normaldir. Eşlemeden sonra "Bağlı cihazlar"da cihaz "WisePanel" olarak görünür.
+- Eşleme reddedilirse kurulum ekranı nedenini Türkçe yazar ve ne yapılacağını söyler. Aynı anda iki yerden kod istenemez.
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez.
+
 ## 15 Aralık 2026 — WhatsApp vekâlet (tek kişilik sohbet panelde)
 - Panele **💬 WhatsApp** görünümü geldi (telefonda Mesajlar'daki **Sohbet** kısayolu, tam ekran). Yalnız yöneticinin belirlediği **tek kişinin** sohbeti görünür; seçilen kullanıcılar ve yöneticiler mesajları okuyup cevap yazabilir.
 - Panel, WhatsApp hesabına **bağlı cihaz** olarak bağlanır (WhatsApp → Bağlı cihazlar → Telefon numarasıyla bağla). Diğer sohbetler hiçbir yere kaydedilmez ve gösterilmez.
