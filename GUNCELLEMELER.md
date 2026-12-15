@@ -3,6 +3,16 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 15 Aralık 2026 — WhatsApp şirket hatları (Hat 1 / Hat 2), Toplu Mesaj, Windows uygulaması 2.2.1
+- **💬 WhatsApp görünümünde yeni sekmeler:** **Hat 1** ve **Hat 2** (şirket WhatsApp numaraları), **Vekâlet** ve **Toplu Mesaj**. Telefonda da aynı sekmeler var.
+- **Hat 1 / Hat 2:** Şirket numarası panele bağlı cihaz olarak bağlanır; tüm sohbetler ve gruplar panelde görünür. Panele giren herkes okur ve yanıtlar. Yazı, fotoğraf, video, belge ve sesli mesaj (mikrofonla kaydedip) gönderilir. Mesaja uzun basınca, sağ tıklayınca ya da ⌄ düğmesiyle Yanıtla, Tepki, Kopyala, Düzenle (yalnız gönderimden sonraki ilk 15 dakika) ve Herkesten sil çıkar. Herkesten silme gönderimden sonraki **60 saat** içinde yapılabilir.
+- Hatların kurulumu (⚙, telefon numarasıyla eşleme) yalnız yöneticide. Aynı numara iki hatta ya da hem hatta hem vekâlette eşlenemez.
+- Hatlar WhatsApp'ın resmî olmayan bir bağlantı kütüphanesiyle çalışır; çok yoğun ya da toplu gönderimde WhatsApp hesabı kısıtlayabilir. Toplu gönderim için Toplu Mesaj sekmesini kullanın.
+- **Toplu Mesaj:** Yalnız **Windows uygulamasında** (2.2.1 ve sonrası) çalışır. İçinde orijinal WhatsApp Web ve WP Toplu Mesaj açılır; ilk açılışta telefondan WhatsApp → Bağlı cihazlar ile QR okutulur. Tarayıcıda ve telefonda bu sekme yalnız açıklama gösterir.
+- **Windows uygulaması 2.2.1:** Yeni logo. Görev çubuğundaki düğme artık boş Windows simgesi ve "Electron" adı yerine WisePanel logosu ve adıyla görünür. Görev çubuğuna eskiden sabitlenmiş "Electron" düğmesi kalırsa sağ tıklayıp **Görev çubuğundan kaldırın**, sonra açık WisePanel'i yeniden sabitleyin.
+- Üst çubuktaki **Ürün aç** düğmesi kaldırıldı; Ürün aç, görünüm sekmelerinde duruyor.
+- *Ana bilgisayar güncellemesi yapıldı.* Windows uygulaması kendini 2.2.1'e günceller (ya da [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir).
+
 ## 15 Aralık 2026 — WhatsApp vekâlet: görüntüleme yalnız Operasyon SENDE iken
 - Vekâlet sohbetini artık **yalnız kurulumda (⚙) seçilen kullanıcılar** görür. Yöneticiler de seçilmedikçe görmez; kurulumdaki listede yöneticiler de var (en çok 10 kişi). Seçilmemiş yönetici, sohbet yerine "kurulumdan kendinizi seçin" yazısını ve Operasyon şalterini görür.
 - **Operasyon NORMAL** iken vekilin sohbet görüntülemesi kapalıdır: mesajlar, fotoğraflar ve yazma kutusu görünmez; ekranda "Operasyon NORMAL: sohbet görüntülemesi kapalı" yazar. **Operasyon SENDE** olunca sohbet kendiliğinden açılır (tüm sohbet görünür); NORMAL'e dönünce yeniden kapanır.
