@@ -3,6 +3,15 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 15 Aralık 2026 — WhatsApp vekâlet: fotoğraf, sesli mesaj, tikler, kişinin durumu, arama
+- **Fotoğraf ve sesli mesaj:** Kişinin gönderdiği fotoğraf ve çıkartma sohbette görünür, dokununca büyür. Sesli mesaj panelde dinlenir (iPhone'da iOS 18.4 ve sonrası gerekir). Video, belge ve tek seferlik fotoğraflar "telefonda açın" diye yazar. Bu güncellemeden önce gelmiş fotoğraflar "[Fotoğraf]" olarak kalır.
+- **Fotoğraf gönderme:** Yazma kutusunun yanındaki ataçla (ya da yapıştırarak / sürükleyip bırakarak) fotoğraf gönderilir; kutuya yazılan metin fotoğrafın açıklaması olur.
+- **Tikler:** Gönderilen mesajlarda ✓ gönderildi, gri ✓✓ iletildi, mavi ✓✓ okundu. Kişi okundu bilgisini kapattıysa tik gri kalır.
+- **Kişinin durumu:** Üstte "çevrimiçi", "yazıyor…" ya da "son görülme bugün 14:37" yazar. Panel sürekli çevrimiçi görünmesin diye bu bilgi yalnız mesaj anlarında sorulur: panelden ya da telefondan yazınca hesap yaklaşık 25 saniye çevrimiçi görünür, sonra çıkar. Kişiden mesaj gelince sorulmaz (telefon bildirimleri susmasın diye).
+- **Arama:** Kişi arayınca sohbette arama satırı çıkar (cevapsız arama kırmızı). Operasyon SENDE iken vekile telefon ve bilgisayar bildirimi gider ("arıyor" ve "cevapsız arama"). Arama panelden açılamaz; telefondan açılır ya da yazarak dönülür.
+- Fotoğraf ve sesler ana bilgisayarda en çok 300 MB tutulur; yer gerekince en eskiler silinir (telefonda durur). Kişi değişince eski kişinin fotoğrafları da silinir.
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez.
+
 ## 15 Aralık 2026 — WhatsApp vekâlet: cevaplar görünüyor, Operasyon SENDE
 - **Kişinin cevapları panelde görünmüyordu:** WhatsApp cevapları çoğu zaman numara yerine gizli bir kimlikle getiriyor; panel bu kimliği yalnız açılışta öğreniyordu. Numara kurulumda sonradan yazılınca cevaplar başka sohbet sanılıp atılıyordu. Düzeltildi: kimlik Kaydet'te ve her gönderimden sonra da öğreniliyor.
 - **Son mesajlar:** Kişi seçilince telefondaki son ~50 mesaj bir kez panele getirilir (kişiye bir şey gitmez). Telefon yanıt vermezse sohbetin tepesindeki "Önceki mesajları yükle" ile yeniden denenir. Tüm geçmiş getirilmez.
