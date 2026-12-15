@@ -3,6 +3,14 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 15 Aralık 2026 — WhatsApp vekâlet: cevaplar görünüyor, Operasyon SENDE
+- **Kişinin cevapları panelde görünmüyordu:** WhatsApp cevapları çoğu zaman numara yerine gizli bir kimlikle getiriyor; panel bu kimliği yalnız açılışta öğreniyordu. Numara kurulumda sonradan yazılınca cevaplar başka sohbet sanılıp atılıyordu. Düzeltildi: kimlik Kaydet'te ve her gönderimden sonra da öğreniliyor.
+- **Son mesajlar:** Kişi seçilince telefondaki son ~50 mesaj bir kez panele getirilir (kişiye bir şey gitmez). Telefon yanıt vermezse sohbetin tepesindeki "Önceki mesajları yükle" ile yeniden denenir. Tüm geçmiş getirilmez.
+- **Kişi değişimi onayı:** Kurulumda sohbet kişisi değişirse panelde görünen sohbet silinir; artık önce sorulur. Telefondaki WhatsApp sohbeti hiçbir zaman silinmez. "Sohbet edilecek kişi" alanına mesajlaşılacak kişinin rehberdeki adı yazılır; sohbeti görecek panel kullanıcısı aşağıdaki listeden işaretlenir.
+- **Operasyon SENDE / NORMAL:** Yönetici sohbetin tepesindeki **Bakamıyorum** tikini işaretleyince vekilin ekranında kırmızı **OPERASYON SENDE** yazar; kaldırınca **OPERASYON NORMAL**. SENDE iken kişiden gelen her mesaj vekile telefon bildirimi ve bilgisayarda masaüstü bildirimi olarak gider (kısa, yumuşak ses; alarm değil). NORMAL iken bildirim gitmez.
+- Bilgisayardaki bildirim için vekilin panelinde üst çubuktaki **Masaüstü bildirimleri** açık olmalı.
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez.
+
 ## 15 Aralık 2026 — WhatsApp eşleme düzeltmesi
 - "Eşleme kodu al" düğmesi "bad-request" hatası veriyordu: panel WhatsApp'a kendini tanımadığı bir cihaz adıyla tanıtıyordu. Düzeltildi; kullanılan WhatsApp kütüphanesi de güvenlik düzeltmesi içeren yeni sürüme (7.2.2) yükseltildi.
 - Eşleme sırasında telefondaki bildirimde "Chrome (Mac OS)" yazabilir, bu normaldir. Eşlemeden sonra "Bağlı cihazlar"da cihaz "WisePanel" olarak görünür.
