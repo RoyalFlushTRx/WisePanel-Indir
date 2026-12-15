@@ -3,6 +3,15 @@
 En yeni en üstte. **Windows uygulaması** sürümleri [Releases](https://github.com/RoyalFlushTRx/WisePanel-Indir/releases) sayfasından indirilir; **panel (ana bilgisayar)** güncellemeleri ana bilgisayara kurulur, diğer bilgisayarlarda bir şey yapmak gerekmez.
 
 
+## 15 Aralık 2026 — WhatsApp vekâlet (tek kişilik sohbet panelde)
+- Panele **💬 WhatsApp** görünümü geldi (telefonda Mesajlar'daki **Sohbet** kısayolu, tam ekran). Yalnız yöneticinin belirlediği **tek kişinin** sohbeti görünür; seçilen kullanıcılar ve yöneticiler mesajları okuyup cevap yazabilir.
+- Panel, WhatsApp hesabına **bağlı cihaz** olarak bağlanır (WhatsApp → Bağlı cihazlar → Telefon numarasıyla bağla). Diğer sohbetler hiçbir yere kaydedilmez ve gösterilmez.
+- Panelden giden mesaj karşı tarafa hesabın sahibinden gelmiş gibi görünür. Panel "okundu" (mavi tik) göndermez ve "çevrimiçi" göstermez. Yalnız yazı gönderilir; gelen fotoğraf ve ses "[Fotoğraf]" / "[Sesli mesaj]" olarak görünür.
+- Her gönderim Hareketler'e "WhatsApp vekâlet sohbetine mesaj gönderdi" diye yazılır. Kurulum (⚙) yalnız yöneticilerde.
+- Kişi değiştirilirse eski sohbet panelden silinir; açık ekranda yazılmış cevap yeni kişiye gitmez. Kişi bir mesajı silerse ya da düzenlerse panelde de silinir / düzelir.
+- WhatsApp'ın resmi olmayan bir bağlantı yöntemi kullanılır; hesabın kısıtlanma riskini kabul ederek açın.
+- *Ana bilgisayar güncellemesi yapıldı;* uzak bilgisayarlarda bir şey yapmanız gerekmez.
+
 ## 14 Aralık 2026 — Gişe taraması tarayıcıyla, daha detaylı
 - Gişe görevi artık JavaScript ile çizilen resmi satış sayfalarını (fiyat, "satın al" düğmesi, "sold out" yazısı sonradan yüklenen sayfalar) panelin görünmez tarayıcısıyla açıp okuyor. Önceden bu sayfalar boş göründüğü için birçok maç "bilinmiyor" ya da "satışta olabilir" kalıyordu.
 - Satın alma düğmesi maça özel bir sayfaya gidiyorsa o sayfa da açılıp kategori ve fiyat orada kontrol ediliyor.
